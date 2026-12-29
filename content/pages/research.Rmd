@@ -16,6 +16,8 @@ Current Publications
 {{</poet>}}
 {{</text-font>}}
 
+**Fort, K. S.**, Bond, R. M., Nisbet, E. C., Garrett, R. K. (in press). How Americans defend political falsehoods: The influence of ideology, information environment, and epistemic beliefs. *Political Communication* [View Article](http://dx.doi.org/10.1080/10584609.2026.2784763)
+
 **Fort, K. S.,** Lopez, R., Shulman, H. C., Riggs, E. E., & Cruz Ibarra, J. (in press). The impacts of code-mixing in a cross-cultural narrative: How processing fluency impacts narrative engagement and attitudes toward out-groups. *Communication Research.* [View Article](https://doi.org/10.1177/00936502241287334)
 
 **Fort, K. S.** & Shulman, H. C. (2024). Using a signal detection approach to understand the impacts of processing fluency and efficacy on accuracy in misinformation detection. *Frontiers in Psychology, 15* (Special Issue: Motivation-Based Approaches to Countering Mass-Mediated Misinformation). [View Article](https://doi.org/10.3389/fpsyg.2024.1417910)
@@ -30,9 +32,7 @@ Work In Progress
 {{</poet>}}
 {{</text-font>}}
 
-**Fort, K. S.**, Bond, R. M., Nisbet, E. C., Garrett, R. K. (under revision). How Individuals Defend Misperceptions: Data from a Panel Survey Over the Course of the 2024 U.S. Presidential Election.
-
-**Fort, K. S.**,  Shulman, H. C., Bond, R. M., Nisbet, E. C., & Garrett, R. K. (submitted). Epistemic Beliefs Predict Truth Detection Ability: Evidence from Three Large-Scale Surveys.
+**Fort, K. S.**,  Shulman, H. C., Bond, R. M., Nisbet, E. C., & Garrett, R. K. (in preparation). Epistemic Beliefs Predict Truth Detection Ability: Evidence from Three Large-Scale Surveys.
 
 Garrett, R. K., **Fort, K. S.**, Bond, R. M., & Nisbet, E. C. (in preparation). Ideological Differences in Belief of the Gist of Falsehoods. 
 
